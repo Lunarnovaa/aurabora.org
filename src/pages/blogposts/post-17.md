@@ -78,10 +78,9 @@ succeed, sometimes they don't. Sometimes its in a direction I think is good,
 sometimes we don't even know what direction they're in. But in all of them, I
 think we'll find something new about what we think we know about human society.
 Each of these examples are about a city that has been rendered in a radically
-new way. We'll look at an ancient city in Ukraine, contructed in a way that
-isn't supposed to be possible, then we'll take a look at a capital in the Andes
-hundreds of years ago, destroyed by revolution, and finally, we'll take a look
-on our doorstep at a short-lived attempt at freedom with-out the state.
+new way. We'll look at an old capital in the Andes
+hundreds of years ago, destroyed by revolution,  then we'll take a look at a city our doorstep, a short-lived attempt at freedom with-out the state, and finally, we'll take a look at an ancient city in Ukraine, contructed in a way that
+isn't supposed to be possible, and I'll offer one glimpse into the possibilities of humanity.
 
 ### A Tale of Three Cities
 
@@ -133,8 +132,9 @@ Around this time, there were in fact environmental changes that probably had a
 part to play in Tiwanaku's collapse. And this is what archaeologists previously
 had reduced it to―bad luck. How unfortunate that the environment changed and the
 empire collapsed. This renders the people of Tiwanaku to be politically benign,
-or apolitical agents, and coincidentally. The people of Tiwanaku, like the
-people of America, are not seen as political actors, only political objects.
+or apolitical agents, unless they are managing those tools of control, the tools of violence. The people of Tiwanaku therefore are not seen as political actors, only political objects.
+
+From this, "democracy," as in a system somewhere between "the people" holding the right to vote on the actions of the state, and "the people" holding the right to vote on who participates in guiding and managing the actions of the state, becomes the only path towards people becoming political actors. 
 
 The dominant conception of politics is that it is something that happens only
 within the state. But this idea also carries with it the flipside of the coin,
@@ -181,7 +181,7 @@ jobs and started working for each other.
 People were fed, the streets were clean, and work was organized peacefully and
 without coercion. They worked not for someone else but for each other. The
 presumption that most people go into when they hear about these ideas is that
-they're just that, ideas. But they're not. They're practices that have been
+they're just that, ideas. But they're more than that. These are practices that have been
 experimented with in our very own society, but have been squashed before we
 could even see where they went. The result of this is that nobody thinks these
 kinds of practices could possibly work, because the dominant narratives are that
@@ -243,10 +243,8 @@ quite abnormal. But what is even more abnormal is the fact that, unlike most
 fortification, or even monumental architecture or buildings found. It appears
 that these cities were entirely ungoverned, or at least, lacked a central power
 apparatus. It's notable that these things aren't found, because archaeologists
-are very well equipped to look for these things, seeing as we've seen them all
-over the world, all over time. In fact, we're predisposed to assume we'll find
-_something_, to have our bias confirmed, so when everything we thought we knew
-about cities turns up to not be true here, something's up.
+are very well equipped to look for these things, seeing as in all the famous ancient archaeological sites in Mesopotamia, Egypt, etc.―the "birthplaces of _civilization_," as they're called―evidence for some kind of administration is very well studied. So much so that archaeologists are predisposed to assume we'll find
+_something_ that will confirm our expectation of centralized and downward flows of violence. And yet, none has been found in these sites.
 
 The most common belief about the development cities is in line with an argument thought of by
 Jean-Jacques Rousseau. According to Rousseau, humanity was blissfully ignorant,
